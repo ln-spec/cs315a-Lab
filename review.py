@@ -1,4 +1,3 @@
-from operator import ge
 from fastapi import FastAPI, Path, Query, Body
 from typing import Optional
 
